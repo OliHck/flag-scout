@@ -54,6 +54,12 @@ More: [Export and import](#export) · [Backup and restore](#backup) · [Your dat
 - **Draw:** draw plays with pen, finger or mouse – see [Draw](#draw).
 - The filters at the top work for **Plays** and **Analysis** together.
 
+### First start {#first-start}
+- With no plays yet, **Plays** shows **Draw your first play**, **Import a file** and **Load example plays**. **Restore a backup** brings back the plays from another device – see [Backup and restore](#backup).
+- **Load example plays** adds four example plays (team “Demo”) to try the catalog, the analysis and the PDF. **Remove examples** above the cards deletes them again.
+- Drawn and imported plays wait in [Drafts](#drafts) first. Until you approve them, Plays shows how many are waiting and **Review drafts**.
+- Sort, the view button and **Show targets** appear once there is a play.
+
 ### Your data stays in this browser {#storage}
 - Your plays are saved **only in this browser on this device**. Nothing is uploaded, there is no account.
 - Another browser, another device or a private window does not see them. Clearing the browser data deletes them.
@@ -184,8 +190,8 @@ More: [Export and import](#export) · [Backup and restore](#backup) · [Your dat
 - The graphic, the play ID with the ☆/★ for [must-know](#must-know) and chips: Formation, Concept, **Depth** ([profile](#depth-profile) and combination, e.g. “Two deep · 2-1-1”), Situation. A highlighted chip means **unsure** – the value was not clear and is not confirmed yet.
 - QB alignment, direction, field and distance are not shown as chips – change them with **Edit**. Filters, heatmap and PDF still use them.
 - Below: the team in bold, season, opponents (“vs …”) and events (“@ …”), the comment and when the play was saved or edited.
-- Fold-out areas: [Game log](#game-log).
-- At the bottom: **Edit**, **Edit in Draw** and **⋯ More** with the rarer actions ([More](#play-more)).
+- Fold-out areas: [Game log](#game-log). On a computer or tablet they start open, on a phone closed. Each remembers when you close it – separately for phone and wide screen.
+- **Edit**, **Edit in Draw** and **⋯ More** with the rarer actions ([More](#play-more)): on a phone at the bottom, on a wide screen right below the chips. There the picture stays in place while you scroll the right side.
 
 ### Chips and editing {#play-edit}
 - Tap a chip (Formation, Concept) to change that entry. **Only the entry changes, never the drawing.**
