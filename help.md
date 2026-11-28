@@ -141,7 +141,7 @@ More: [Export and import](#export) · [Backup and restore](#backup) · [Your dat
 - The marks are part of the JSON export and the [backup](#backup): Restore brings them back, [Import](#import) puts them on the new IDs.
 
 ### Manage teams {#teams}
-- **Manage teams** next to the Team filter: **Hide** / **Show** a team or **Delete** all its plays (you confirm by typing the team name).
+- **Manage teams** next to the Team filter (on a phone in the row with the ☆ and More filters): **Hide** / **Show** a team or **Delete** all its plays (you confirm by typing the team name).
 - Each team shows its **code** – the start of its play IDs, e.g. `ABC` in `ABC_Spread_03`. **Code** changes it: 2–6 capital letters or digits, not used by another team.
 - If plays already use the old code, you choose: **Rename play IDs too** (only the code at the start changes, e.g. `ABC_Spread_03` → `AB_Spread_03`; game log, must-know marks, Undo last edit and drafts move along) or **Only change the team code** (existing IDs stay, new plays get the new code). If a new ID already exists, nothing is renamed and the IDs are listed.
 - **+ New team** adds a team with name and code before it has plays – choose it in [Draw](#draw) or when you edit plays.
