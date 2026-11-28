@@ -104,10 +104,11 @@ More: [Export and import](#export) · [Backup and restore](#backup) · [Your dat
 ## Plays {#catalog}
 
 ### Cards and sorting {#cards}
-- Each card shows the play's graphic, its ID and the ★ for [must-know](#must-know). Formation, concept, depth and comment are in the [play details](#play).
+- Each card shows the play's graphic, its ID and the ★ for [must-know](#must-know) (tapping just next to the star also counts). Formation, concept, depth and comment are in the [play details](#play).
 - The play ID is built from team, formation, Endzone and a number, e.g. `TIGE_Spread_03` or `TIGE_Pro_EZ_01` (team “Tigers”). It changes when the formation or the field changes.
 - **Sort:** by name, by formation, by date (newest or oldest saved first) or by **Frequency** (most uses in the [game log](#game-log) first – the Opponent and Down filters count; same number → by ID). Open Field plays always come first, then Endzone plays, grouped by distance: 10 yd / 2PAT, 5–10 yd, 5 yd / 1PAT. With Frequency there are no distance groups – all Endzone plays are sorted by uses.
 - PDF and ‹ › in the play details follow the same order.
+- **Compact view** (the grid button next to Sort): smaller cards – two per row on a phone, five or more on a computer, using the full window width. Long play IDs are shortened with “…”; the browser remembers your choice. Tap it again for the large cards. Selecting, Show targets work the same, the PDF does not change.
 - **Show targets** shows the targets on every card (off by default). The number of uses from the [game log](#game-log) always stands next to the ★, e.g. “×7”.
 
 ### Filters {#catalog-filters}
