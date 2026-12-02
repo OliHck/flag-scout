@@ -46,8 +46,9 @@ More: [Export and import](#export) · [Backup and restore](#backup) · [Your dat
 ## Getting started {#start}
 
 ### The page at a glance {#tabs}
-- **Header:** the number of plays and teams, **PDF export**, the menu **Export ▾** (with [Backup & restore](#backup)), **Import** and **?** (this help). On a phone these sit in the menu **⋯** next to the title.
+- **Header:** the number of plays and teams, **PDF export**, the menu **Export ▾** (with [Backup & restore](#backup) and [Manage teams](#teams)), **Import** and **?** (this help). On a phone these sit in the menu **⋯** next to the title.
 - **Tabs:** the tab row stays at the top while you scroll. If there are more tabs than fit, the edge fades and a small arrow **‹ ›** shows – tap it or swipe the row. Switching tabs further down the page keeps the tab row where it is.
+- **Back and forward** of the browser (also the mouse side buttons and Android’s back button) go to the previous tab and close an open play, the help or a dialog. Forward opens the tab or play again. While you edit a play, the first Back only warns – go back again to discard the changes.
 - **Plays:** all plays as cards, with filters. Tap a card to open the [play details](#play).
 - **Analysis:** the [heatmap](#heatmap) of route ends for the filtered plays.
 - **Drafts:** new plays wait here until you approve them – see [Drafts](#drafts).
@@ -147,7 +148,7 @@ More: [Export and import](#export) · [Backup and restore](#backup) · [Your dat
 - The marks are part of the JSON export and the [backup](#backup): Restore brings them back, [Import](#import) puts them on the new IDs.
 
 ### Manage teams {#teams}
-- **Manage teams** next to the Team filter (on a phone in the row with the ☆ and More filters): **Hide** / **Show** a team or **Delete** all its plays (you confirm by typing the team name).
+- **Manage teams** in the menu **Export ▾** (on a phone **⋯**): **Hide** / **Show** a team or **Delete** all its plays (you confirm by typing the team name).
 - Each team shows its **code** – the start of its play IDs, e.g. `ABC` in `ABC_Spread_03`. **Code** changes it: 2–6 capital letters or digits, not used by another team.
 - If plays already use the old code, you choose: **Rename play IDs too** (only the code at the start changes, e.g. `ABC_Spread_03` → `AB_Spread_03`; game log, must-know marks, Undo last edit and drafts move along) or **Only change the team code** (existing IDs stay, new plays get the new code). If a new ID already exists, nothing is renamed and the IDs are listed.
 - **+ New team** adds a team with name and code before it has plays – choose it in [Draw](#draw) or when you edit plays.
@@ -202,7 +203,7 @@ More: [Export and import](#export) · [Backup and restore](#backup) · [Your dat
 
 ### Previous, next, swipe {#play-nav}
 - **‹ ›** at the top step through the plays in catalog order with the current filters, e.g. “3 / 41”.
-- On a computer use the arrow keys ← →, on a phone swipe sideways. **×** or Esc closes the play.
+- On a computer use the arrow keys ← →, on a phone swipe sideways. **×**, Esc or the browser’s Back closes the play.
 
 ### Edit in Draw {#play-draw}
 - **Edit in Draw** opens the play in the [Draw](#draw) tab to change routes and line-up. “Save changes” saves it right back into the catalog with the same ID.
