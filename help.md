@@ -452,7 +452,7 @@ The **Depth** filter (More filters) lists the profiles (“Vertical (all)”) wi
 - Before importing, the dialog shows each play, where it goes and its new ID. Every play gets a **new ID**; plays that are already in the catalog or in Drafts are skipped.
 - Must-know marks and the game log in the file go along to the new ID (a draft gets its mark when you approve it).
 - Variants of catalog plays always go to Drafts, to merge them there.
-- To bring back your own backup with the same IDs use [Restore](#backup), not Import.
+- To bring back your own backup with the same IDs use [Restore](#backup), not Import. If you choose a backup file here, the dialog says so: **Restore instead** opens Backup & restore with that file, **Import anyway** imports its plays like any other file.
 
 ### Older and newer files {#file-versions}
 - Every JSON file (export, selection, backup, folder file) starts with a short note on the version of the play format it was saved with.
