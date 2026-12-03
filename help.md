@@ -452,6 +452,8 @@ The **Depth** filter (More filters) lists the profiles (“Vertical (all)”) wi
 - Before importing, the dialog shows each play, where it goes and its new ID. Every play gets a **new ID**; plays that are already in the catalog or in Drafts are skipped.
 - Must-know marks and the game log in the file go along to the new ID (a draft gets its mark when you approve it).
 - Variants of catalog plays always go to Drafts, to merge them there.
+- **Plays you already have** still count: if a play in the file is the same as a catalog play and brings new uses (targets), it goes to Drafts as “Same as …”. When you approve it, the uses go into the game log of your play (targets of a mirrored play are matched to your receivers). Uses that are already in the game log are not added again.
+- **Count plays without targets as played once**: tick it for plays from a scouted game. Every play in the file without a use gets one use without target – new plays and plays you already have. Plays that came from your own export (same ID) never get one. The dialog shows how many uses go to existing plays.
 - To bring back your own backup with the same IDs use [Restore](#backup), not Import. If you choose a backup file here, the dialog says so: **Restore instead** opens Backup & restore with that file, **Import anyway** imports its plays like any other file.
 
 ### Older and newer files {#file-versions}
