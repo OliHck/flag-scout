@@ -46,7 +46,7 @@ More: [Export and import](#export) · [Backup and restore](#backup) · [Your dat
 ## Getting started {#start}
 
 ### The page at a glance {#tabs}
-- **Header:** the number of plays and teams, **PDF export**, the menu **Export ▾** (with [Backup & restore](#backup) and [Manage teams](#teams)), **Import** and **?** (this help). On a phone these sit in the menu **⋯** next to the title.
+- **Header:** the number of plays and teams, **PDF export**, the menu **Export ▾** (with [Backup & restore](#backup)), **Import**, [Teams](#teams) and **?** (this help). On a phone these sit in the menu **⋯** next to the title.
 - **Tabs:** the tab row stays at the top while you scroll. If there are more tabs than fit, the edge fades and a small arrow **‹ ›** shows – tap it or swipe the row. Switching tabs further down the page keeps the tab row where it is.
 - **Back and forward** of the browser (also the mouse side buttons and Android’s back button) go to the previous tab and close an open play, the help or a dialog. Forward opens the tab or play again. While you edit a play, the first Back only warns – go back again to discard the changes.
 - **Plays:** all plays as cards, with filters. Tap a card to open the [play details](#play).
@@ -89,7 +89,7 @@ More: [Export and import](#export) · [Backup and restore](#backup) · [Your dat
 
 ### Move plays to another catalog {#catalog-move}
 - Only shown when there are at least two catalogs.
-- **A whole team:** Manage teams → Teams → **Move to… ▾** next to the team → choose the catalog.
+- **A whole team:** Teams → **Move to… ▾** next to the team → choose the catalog.
 - **Any plays, also from several teams:** **Select**, pick the plays → **Move to catalog (n)** → choose the catalog.
 - It asks first, e.g. “Move 22 plays (Team A) to “Club”? 3 get new IDs.”
 - Game log and must-know marks move along. Drafts stay in this catalog, and so do the opponents named in other plays.
@@ -147,8 +147,8 @@ More: [Export and import](#export) · [Backup and restore](#backup) · [Your dat
 - The mark belongs to the play ID – if the ID changes (new formation), the mark is lost.
 - The marks are part of the JSON export and the [backup](#backup): Restore brings them back, [Import](#import) puts them on the new IDs.
 
-### Manage teams {#teams}
-- **Manage teams** in the menu **Export ▾** (on a phone **⋯**): **Hide** / **Show** a team or **Delete** all its plays (you confirm by typing the team name).
+### Teams {#teams}
+- **Teams** in the header (on a phone in the menu **⋯**): **Hide** / **Show** a team or **Delete** all its plays (you confirm by typing the team name).
 - Each team shows its **code** – the start of its play IDs, e.g. `ABC` in `ABC_Spread_03`. **Code** changes it: 2–6 capital letters or digits, not used by another team.
 - If plays already use the old code, you choose: **Rename play IDs too** (only the code at the start changes, e.g. `ABC_Spread_03` → `AB_Spread_03`; game log, must-know marks, Undo last edit and drafts move along) or **Only change the team code** (existing IDs stay, new plays get the new code). If a new ID already exists, nothing is renamed and the IDs are listed.
 - **+ New team** adds a team with name and code before it has plays – choose it in [Draw](#draw) or when you edit plays.
@@ -156,12 +156,12 @@ More: [Export and import](#export) · [Backup and restore](#backup) · [Your dat
 - Backups: the dialog links to [Backup & restore](#backup).
 
 ### Opponents {#opponents}
-- **Manage teams → Opponents** lists every name that only appears as an opponent (no plays of its own), with the number of plays and uses.
+- **Teams → Opponents** lists every name that only appears as an opponent (no plays of its own), with the number of plays and uses.
 - **Rename** fixes a name everywhere – in the plays, the [game log](#game-log) and the drafts. Renaming to a name that already exists (upper/lower case does not matter) merges both.
 - **Delete** removes the name from all plays and drafts. The uses stay in the game log, with unknown opponent.
 
 ### Events {#events-manage}
-- **Manage teams → Events** lists every [event](#events) of plays and uses, with the number of plays and uses.
+- **Teams → Events** lists every [event](#events) of plays and uses, with the number of plays and uses.
 - **Rename** fixes a name everywhere – in the plays, the [game log](#game-log) and the drafts. Renaming to a name that already exists (upper/lower case does not matter) merges both.
 - **Delete** removes the name from all plays and drafts. The uses stay in the game log, with unknown event.
 
@@ -224,12 +224,12 @@ More: [Export and import](#export) · [Backup and restore](#backup) · [Your dat
 - Folded, it shows a summary like “5× · Z 3 · C 1 · – 1” (– = no target).
 - Layout (same in Draw and Drafts): opponent and event as small selectors top right (in Draw only with several opponents or events in the Save box), then **Down**, **↔ Flipped**, **Target player**. The first entry makes a chosen team an opponent of the play. **Undo last entry** removes the last one; delete single entries in the list.
 - **▶ 1:02:05** at an entry opens the YouTube video shortly before that moment.
-- Rename, merge or delete opponents in [Manage teams → Opponents](#opponents); also settable in Draw, Drafts and [Edit several plays](#bulk-edit).
+- Rename, merge or delete opponents in [Teams → Opponents](#opponents); also settable in Draw, Drafts and [Edit several plays](#bulk-edit).
 
 ### Events {#events}
 - An **event** says when a play was used, e.g. “Worldcup”. Optional, several possible.
 - The event selector works like the opponent one; “+ new event …” also adds it to the play. Preselected: Event filter, else the last event used.
-- Rename, merge or delete events in [Manage teams → Events](#events-manage).
+- Rename, merge or delete events in [Teams → Events](#events-manage).
 
 ### Targets {#targets}
 - **Target player**: one button per receiver and the center (option routes per ending, e.g. “+Z·2”), **QB run**, **No target** (throwaway, sack, no clear receiver – counts in the target share) and **Played** (target not known – counts only as a use).
@@ -461,7 +461,7 @@ The **Depth** filter (More filters) lists the profiles (“Vertical (all)”) wi
 - **Unknown fields**: if a file has fields this version does not know, the dialog lists them (“unknown fields (kept)”). They stay in the play and are not dropped.
 
 ### Backup and restore {#backup}
-- **Export ▾ → Backup & restore** has everything in one place: when you last backed up, **Back up now** and **Restore from backup**. Manage teams links there, too.
+- **Export ▾ → Backup & restore** has everything in one place: when you last backed up, **Back up now** and **Restore from backup**. The Teams dialog links there, too.
 - **Back up now** (or **Export now** in the backup bar) saves all plays with their game log and must-know marks in one JSON file. Keep it outside this browser, e.g. in your mail or cloud.
 - The bar at the top reminds you when there is no backup yet, or the last one is older than 7 days and plays changed. “Export all plays as JSON” with “Include game log” counts as a backup, too – without the game log it does not. The bar counts plays like the header – hidden teams and archived plays are in the backup too and shown in brackets. On a phone it is one line with **Export now**.
 - **Restore from backup**: choose a backup file. Only what is missing is restored, with the old IDs, game log and must-know marks – existing plays, game log entries and marks are never overwritten.
