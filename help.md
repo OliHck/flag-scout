@@ -224,6 +224,7 @@ More: [Export and import](#export) · [Backup and restore](#backup) · [Your dat
 - Folded, it shows a summary like “5× · Z 3 · C 1 · – 1” (– = no target).
 - Layout (same in Draw and Drafts): opponent and event as small selectors top right (in Draw only with several opponents or events in the Save box), then **Down**, **↔ Flipped**, **Target player**. The first entry makes a chosen team an opponent of the play. **Undo last entry** removes the last one; delete single entries in the list.
 - **▶ 1:02:05** at an entry opens the YouTube video shortly before that moment.
+- **▶ clip** at an entry opens the clip in the video app the play came from (only for plays brought in with an [Import](#import) file that carries a link).
 - Rename, merge or delete opponents in [Teams → Opponents](#opponents); also settable in Draw, Drafts and [Edit several plays](#bulk-edit).
 
 ### Events {#events}
