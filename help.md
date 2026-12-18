@@ -120,7 +120,7 @@ More: [Export and import](#export) · [Backup and restore](#backup) · [Your dat
 
 ### Filters {#catalog-filters}
 - Always visible: **Team**, **Field** (switch **All · Open Field · Endzone**, with the number of plays), **Formation** and the ☆ for must-know plays only.
-- **More filters ▸**: Direction, Concept, Depth ([profile](#depth-profile) or combination, e.g. 2-1-1), Season, Opponent, Event, Target, Down and Search (play ID, comment, concept, opponent, event). Folded, the button shows how many of them are set.
+- **More filters ▸**: Direction, Concept, Depth ([profile](#depth-profile) or combination, e.g. 2-1-1), Season, Opponent, Event, Target, Down, Field pos. and Search (play ID, comment, concept, opponent, event). Folded, the button shows how many of them are set.
 - Every list only offers values that exist with the other filters, with the number of plays, e.g. “Flood (3)”.
 - **Several values per filter** (all filters except Field): tap a filter to open its list and tick as many values as you like – e.g. Formation Trips and 4-Bunch, or two opponents. The list stays open; tap next to it or press Esc to close.
   - Plays need to match **one** of the ticked values of a filter and **all** filters, e.g. “Trips or 4-Bunch, and season 2026”.
@@ -131,7 +131,7 @@ More: [Export and import](#export) · [Backup and restore](#backup) · [Your dat
 - **Show archived** (in More filters) shows [archived plays](#archive) greyed out with the badge “Archived”.
 - **Clear filters** resets all filters, including Show archived – with a [focus](#focus) it is called **Reset to focus** and goes back to the focus. Filters also apply to the [heatmap](#heatmap), the PDF and the exports.
 - **Field** is one switch for Plays and Analysis – a field you pick in one tab also applies in the other. The Analysis always shows one field, so **All** is greyed out there: with All it picks one itself, marked with * (explained below the heatmap), and the filter stays All, so the Plays tab still shows all plays. A Depth combination that does not exist in the new field is removed.
-- Opponent, Event, Target and Down come from the [game log](#game-log) and the play itself ([events](#events)).
+- Opponent, Event, Target, Down and Field pos. ([field position](#field-position)) come from the [game log](#game-log) and the play itself ([events](#events)).
 
 ### Focus {#focus}
 - A focus is a saved set of filters, e.g. the current season and tournament – also with several values, e.g. two teams. The page always starts with it, in Plays and Analysis.
@@ -220,9 +220,9 @@ More: [Export and import](#export) · [Backup and restore](#backup) · [Your dat
 ## Game log {#game-log}
 
 ### Uses and opponents {#uses}
-- The **Game log** in the play details records each use: opponent, event, down and target. No result (complete, yards).
+- The **Game log** in the play details records each use: opponent, event, down, field position and target. No result (complete, yards).
 - Folded, it shows a summary like “5× · Z 3 · C 1 · – 1” (– = no target).
-- Layout (same in Draw and Drafts): opponent and event as small selectors top right (in Draw only with several opponents or events in the Save box), then **Down**, **↔ Flipped**, **Target player**. The first entry makes a chosen team an opponent of the play. **Undo last entry** removes the last one; delete single entries in the list.
+- Layout (same in Draw and Drafts): opponent and event as small selectors top right (in Draw only with several opponents or events in the Save box), then **Down**, **↔ Flipped**, **Field position**, **Target player**. The first entry makes a chosen team an opponent of the play. **Undo last entry** removes the last one; delete single entries in the list.
 - **▶ 1:02:05** at an entry opens the YouTube video shortly before that moment.
 - **▶ clip** at an entry opens the clip in the video app the play came from (only for plays brought in with an [Import](#import) file that carries a link).
 - Rename, merge or delete opponents in [Teams → Opponents](#opponents); also settable in Draw, Drafts and [Edit several plays](#bulk-edit).
@@ -241,12 +241,18 @@ More: [Export and import](#export) · [Backup and restore](#backup) · [Your dat
 - Optional: **1st–4th**, **1PAT** or **2PAT** – applies to the next entries until tapped again. Change single entries in the list.
 - The summary shows e.g. “Downs: 1st 2 · 3rd 1”. The **Down** filter also finds plays with 1PAT/2PAT in their situation.
 
+### Field position {#field-position}
+- Optional: where the line of scrimmage was – **O0–O24** in your own half, **25** at midfield, **D24–D0** in the opponent’s half (D10 = 10 yd to the goal line). Type it or tap **O5**, **25** or **D10**; applies to the next entries until cleared. Change single entries in the list.
+- Endzone plays without a field position use their line of scrimmage (1PAT = 5 yd, 2PAT = 10 yd). A warning shows when an Endzone play has a use more than 10 yd out, or an Open Field play one within 10 yd.
+- In Drafts, **Set D10 for n targets without position** fills in the rest; [Edit several plays](#bulk-edit) can do the same for drafts.
+- The summary shows e.g. “Field position: D10 2 · O20 1”. Filter and heatmap use five areas: O0–O10 · O11–O24 · 25 · D24–D11 · D10–D0 (Endzone: by yards to the goal line).
+
 ### Flipped {#flipped}
 - **↔ Flipped** (below Down): the play ran mirrored; the target stays the same route. Applies to the next entries, off for every new play. **↔** at an entry changes it later. Not in Draw.
 - In the [heatmap](#count) with Side “Real side” and Count “By frequency” or “Targets only”, flipped uses count on the mirrored side.
 
 ### Where the game log counts {#game-log-use}
-- Filters **Opponent**, **Event**, **Target** and **Down** (More filters). With an opponent or event filter only the uses against that opponent or at that event count everywhere; with both, only uses against that opponent at that event.
+- Filters **Opponent**, **Event**, **Target**, **Down** and **Field pos.** (More filters). With an opponent or event filter only the uses against that opponent or at that event count everywhere; with both, only uses against that opponent at that event.
 - Heatmap: [Count](#count) “By frequency” and “Targets only”, the Target bars and “Group by Opponent”.
 
 ## Draw {#draw}
@@ -301,7 +307,7 @@ More: [Export and import](#export) · [Backup and restore](#backup) · [Your dat
 - Pick the **Concept** (a suggestion from the routes is preselected); **Depth** is counted for you. Add a situation (e.g. “3rd & 5”), a comment and targets if you like.
 - Without a team the play cannot be saved: **Save & next** then jumps to the Team field.
 - **Save & next** saves the play as a draft with the next free number of the team and clears the field for the next play with the same setup. Receiver labels and colors (also the center's color) stay for the next play. The down for targets is cleared too – pick it again for the next play.
-- Targets: **Down** and **Target player** as in the [game log](#targets); opponent and event come from the Save box. No Flipped here.
+- Targets: **Down**, **Field position** and **Target player** as in the [game log](#targets); opponent and event come from the Save box. No Flipped here.
 - Targets: with **1PAT** or **2PAT** in the setup, the same PAT is preselected as the down for targets and is set for every target without a down (also after **Save & next**). With a down 1st–4th selected instead, a hint asks if that is intended. You can still add the target and save – a play can also be run on a normal down.
 - Plays of one team on one day form a group in Drafts (“Draw · Team · date”). “Review in Drafts” jumps there.
 - The same play as one in the catalog becomes a draft marked “Same as …” or “Variant of …” – see [Duplicates and variants](#duplicates).
@@ -389,12 +395,14 @@ More: [Export and import](#export) · [Backup and restore](#backup) · [Your dat
 “Real side” shows plays as drawn (not mirrored); with Count “By frequency” or “Targets only”, uses marked [flipped](#flipped) count mirrored. “Strong right” mirrors plays with direction Left, so the strong side is always right.
 
 ### Group by {#group-by}
-Splits the heatmap into one per formation, team, direction, concept, depth, season, opponent or down. A play with several opponents appears in each of their groups.
+Splits the heatmap into one per formation, team, direction, concept, depth, season, opponent, down or field position. A play with several opponents appears in each of their groups.
 
 - **Down** shows the groups in a fixed order: 1st, 2nd, 3rd, 4th, 1PAT, 2PAT, then “No down”. A play used on several downs appears in each of them; with Count “By frequency” or “Targets only” each group counts only the uses on its down. See [Down](#down-select) for where the down comes from.
 
+- **Field position** shows the [field areas](#field-select) in a fixed order, then “No position”. A play used in several areas appears in each of them; with Count “By frequency” or “Targets only” each group counts only its uses.
+
 ### Options {#heatmap-options}
-- **Options ▸** folds out five settings: **Split option endings** (each ending of an option route counts on its own), **Show routes** (the routes next to the heatmap), **Count**, [Receiver](#receiver) and [Down](#down-select).
+- **Options ▸** folds out six settings: **Split option endings** (each ending of an option route counts on its own), **Show routes** (the routes next to the heatmap), **Count**, [Receiver](#receiver), [Down](#down-select) and [Field](#field-select).
 - Folded, settings that differ from the default stay visible as chips; × sets one back.
 
 ### Receiver {#receiver}
@@ -410,6 +418,12 @@ Splits the heatmap into one per formation, team, direction, concept, depth, seas
 - 1st–4th come from the down of each use in the [game log](#game-log). **1PAT and 2PAT come only from the play’s situation**: every use of a PAT play counts as that PAT, a PAT down set on a use counts as “No down”.
 - Plays without a use (or without a down) count as **No down**. With downs chosen they drop out; the line below the heatmap says how many.
 - Works with Count, Group by (with Group by Down only the chosen downs show) and the Down filter at the top (both apply). Concepts & depth ignore this choice.
+
+### Field {#field-select}
+- Under **Options**, choose one or more field areas: Open Field **O0–O10**, **O11–O24**, **25**, **D24–D11**, **D10–D0**; Endzone **1–4 yd**, **5 yd**, **6–9 yd**, **10 yd**, **11+ yd** (yards to the goal line); plus **No position**. Heatmap and Show routes then count only the uses in these areas, e.g. to see what a team calls in the red zone.
+- **All** (default) shows every play. Tap an area again to remove it. Folded, the choice stays visible as a chip “Field: D10–D0 ×”.
+- The area comes from the [field position](#field-position) of each use. Endzone plays without one use their line of scrimmage. Plays without a position drop out when areas are chosen.
+- Works with Count, Group by and the Field pos. filter at the top (both apply). Concepts & depth ignore this choice.
 
 ### Count {#count}
 “Every play once” – each play counts once. “By frequency” – plays count as often as they were used ([game log](#game-log)); plays without entries count once. “Targets only” – only route ends that were targeted in the game log. With several opponents, events or downs ticked in the filters, their uses count together.
