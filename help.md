@@ -477,6 +477,7 @@ The **Depth** filter (More filters) lists the profiles (“Vertical (all)”) wi
 - **Older files** stay readable: Import and Restore bring their plays up to date first, so nothing is lost when the format changes. Files from before this note count as the oldest version.
 - **File from a newer version**: the dialog says so – reload the page to get the update, then import or restore again. The plays are read anyway.
 - **Unknown fields**: if a file has fields this version does not know, the dialog lists them (“unknown fields (kept)”). They stay in the play and are not dropped.
+- **Not readable**: plays with invalid values (for example text instead of a number, or a color that is not a color) are skipped. Import and restore name the play and the field; all other plays in the file are taken over.
 
 ### Backup and restore {#backup}
 - **Export ▾ → Backup & restore** has everything in one place: when you last backed up, **Back up now** and **Restore from backup**. The Teams dialog links there, too.
