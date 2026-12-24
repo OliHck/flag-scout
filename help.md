@@ -297,7 +297,12 @@ More: [Export and import](#export) · [Backup and restore](#backup) · [Your dat
 - **?** does nothing while you type in a field – there it just types the character.
 
 ### Selected player {#draw-player}
-- Tap a player: change the **label** (X, Y, Z or initials – Enter or a click anywhere else saves it and ends Move, Esc cancels) and the **colour**, set **Comeback ^** (arrow back toward the line), switch the route between **Curve** (as drawn) and **Straight** (tidied like Auto), remove delays, or delete the route, the last option, the motion or the ball path.
+- Tap a player: change the **label** (X, Y, Z or initials – Enter or a click anywhere else saves it and ends Move, Esc cancels) and the **colour**, set **Comeback ^** (arrow back toward the line) or **End unclear ?** (the player leaves the picture before you see the real end), switch the route between **Curve** (as drawn) and **Straight** (tidied like Auto), remove delays, or delete the route, the last option, the motion or the ball path.
+
+### Unclear route end {#end-unclear}
+- Draw the route as far as you can see it, tap the player and choose **End unclear ?**. The play then shows a **?** instead of the arrowhead. Tap the button again to remove it; making the route longer removes it, too.
+- [Depth](#glossary) counts such a route as deep if it runs upfield at the end, otherwise where it was last seen. The [heatmap](#heatmap) leaves the end out and tells you how many are missing.
+- A play with an unclear end is never merged automatically – you only get a note that it could be the same as another play.
 
 ### Delay {#delay}
 - Choose the tool **Delay** and tap a route where the receiver delays (stutter at the start, hook & go after 5 yd …) – a short zigzag appears there. Tap it again to remove it, or select the player and use **Remove delay**.
@@ -372,6 +377,7 @@ More: [Export and import](#export) · [Backup and restore](#backup) · [Your dat
 - **Variant of …:** same line-up, exactly one route different. “Approve merge” adds the different route as a dashed **option** to the existing play (a preview shows the result).
 - **Keep separate** turns it into a normal draft that is saved as its own play.
 - If the catalog play is [archived](#archive), the draft says “Matches archived play … – unarchive?”; **Unarchive** brings it back instead of saving the play again.
+- A route with an [unclear end](#end-unclear) is compared only as far as it is visible. You get a note that it could be the same play; nothing is merged or skipped.
 - Plays from different seasons are never merged – you only get a note. In the Endzone mirrored plays are kept separate, too.
 
 ## Analysis: heatmap {#heatmap}
@@ -380,6 +386,7 @@ More: [Export and import](#export) · [Backup and restore](#backup) · [Your dat
 - Shows the **share of route ends per zone** for the filtered plays (or only the [selected plays](#analysis-scope)); [archived plays](#archive) never count. Zones are the same as in [Depth](#glossary): Open Field depth from the line (short ≤ 7 yd incl. backfield, intermediate 7–12 yd, deep > 12 yd); Endzone depth from the goal line (short more than 1.5 yd before it incl. backfield, **goalline** from 1.5 yd before to 2.5 yd past it, deep more than 2.5 yd past it).
 - **Field:** the heatmap shows Open Field or Endzone – the plays of the other field are not counted. Use the **Field** switch at the top, the same as in the Plays tab ([filters](#catalog-filters)). **All** is greyed out here: with All set in the Plays tab, the Analysis shows the field with plays (the last one shown first), marked with * – a small line below the heatmap explains it. Tapping a field here filters everywhere – go back to All in the Plays tab. With [Selection](#analysis-scope) only the Field switch stays at the top, without All – it only changes the analysis, not the filter.
 - Players **without a route** are not shown in the heatmap (in Depth they count as short).
+- Routes with an [unclear end](#end-unclear) are left out; a line below the heatmap says how many.
 - A **route end is not the pass target** – for targets use [Count](#count) → “Targets only”.
 - Few plays give a “small sample” note: read the numbers with care.
 
@@ -513,6 +520,7 @@ The **Depth** filter (More filters) lists the profiles (“Vertical (all)”) wi
 - **Depth profile** – the depth numbers in one word: Vertical, Quick, Two deep, Middle or Mixed (see [Depth profile](#depth-profile)).
 - **Option ending** – a dashed second ending of a route: the receiver reads and picks one.
 - **Comeback ^** – a route whose end points back toward the line (hitch, comeback).
+- **End unclear ?** – the end of the route is not visible; a **?** replaces the arrowhead (see [Unclear route end](#end-unclear)).
 - **Delay** – a short zigzag on a route: stutter, hook & go.
 - **Motion** – pre-snap movement of a player (grey dashed line).
 - **Side snap / pitch / handoff** – ball paths other than the direct snap to the QB.
