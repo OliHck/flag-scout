@@ -191,6 +191,7 @@ More: [Export and import](#export) · [Backup and restore](#backup) · [Your dat
 - The graphic, the play ID with the ☆/★ for [must-know](#must-know) and chips: Formation, Concept, **Depth** ([profile](#depth-profile) and combination, e.g. “Two deep · 2-1-1”), Situation. A highlighted chip means **unsure** – the value was not clear and is not confirmed yet.
 - QB alignment, direction, field and distance are not shown as chips – change them with **Edit**. Filters, heatmap and PDF still use them.
 - Below: the team in bold, season, opponents (“vs …”) and events (“@ …”), the comment and when the play was saved or edited.
+
 - Fold-out areas: [Game log](#game-log). On a computer or tablet they start open, on a phone closed. Each remembers when you close it – separately for phone and wide screen.
 - **Edit**, **Edit in Draw** and **⋯ More** with the rarer actions ([More](#play-more)): on a phone at the bottom, on a wide screen right below the chips. There the picture stays in place while you scroll the right side.
 
